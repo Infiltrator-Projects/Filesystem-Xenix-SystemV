@@ -4,7 +4,7 @@
 
 The [XENIX System V handbook](docs/Xenix-SystemV.pdf) explores **The two-sector superblock**. Its 52 pages include a worked image, annotated source, field tables, I/O traces, recovery exercises and a linked index.
 
-This documentation-only package installs `/System/Resources/Documentation/Filesystem-Xenix-SystemV.pdf`. The exercise selects the historical profile in the shared System V family source. There is no standalone module in this release.
+This documentation-only package installs `/System/Resources/Manuals/Filesystems/Xenix SystemV.pdf`. The exercise selects the historical profile in the shared System V family source. There is no standalone module in this release.
 
 Save the original PDF and extract the attached `workshop.zip`. With the Linux development tools listed in the lab, run these commands from the checkout root using a fresh study directory.
 
